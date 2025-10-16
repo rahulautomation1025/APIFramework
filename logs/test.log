@@ -1,0 +1,176 @@
+22:17:33.326 [main] INFO  com.api.listeners.TestListener - Test Started: loginTest
+22:17:35.195 [main] INFO  com.api.filters.LoggingFilter - Request:
+22:17:35.196 [main] INFO  com.api.filters.LoggingFilter - Headers:
+22:17:36.279 [main] INFO  com.api.filters.LoggingFilter - Response Status: 200
+22:17:36.343 [main] INFO  com.api.filters.LoggingFilter - Response Body: {
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJSYWh1bDEwMjUiLCJpYXQiOjE3NjA0NzY2NTYsImV4cCI6MTc2MDQ4MDI1Nn0.YBToTjS9ronEht9f3Vx0FvclkBMD-iSErTBnHVk-5Ww",
+    "type": "Bearer",
+    "id": 3024,
+    "username": "Rahul1025",
+    "email": "rrahul.gupta1089@gmail.com",
+    "roles": [
+        "ROLE_USER"
+    ]
+}
+22:17:36.420 [main] INFO  com.api.listeners.TestListener - Test Passed: loginTest
+22:18:57.247 [main] INFO  com.api.listeners.TestListener - Test Started: loginTest
+22:18:59.084 [main] INFO  com.api.filters.LoggingFilter - Request: POST http://64.227.160.186:8080/api/auth/login
+22:18:59.085 [main] INFO  com.api.filters.LoggingFilter - Headers: Accept=*/*
+Content-Type=application/json
+22:19:00.207 [main] INFO  com.api.filters.LoggingFilter - Response Status: 200
+22:19:00.261 [main] INFO  com.api.filters.LoggingFilter - Response Body: {
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJSYWh1bDEwMjUiLCJpYXQiOjE3NjA0NzY3NDAsImV4cCI6MTc2MDQ4MDM0MH0.ep0ceasyN5_uyzQiZOabBnn70bo3IPAkunHttVzGE1c",
+    "type": "Bearer",
+    "id": 3024,
+    "username": "Rahul1025",
+    "email": "rrahul.gupta1089@gmail.com",
+    "roles": [
+        "ROLE_USER"
+    ]
+}
+22:19:00.325 [main] INFO  com.api.listeners.TestListener - Test Passed: loginTest
+22:19:33.416 [main] INFO  com.api.listeners.TestListener - Test Started: loginTest
+22:19:35.277 [main] INFO  com.api.filters.LoggingFilter - Request:
+22:19:35.278 [main] INFO  com.api.filters.LoggingFilter - Headers: Accept=*/*
+Content-Type=application/json
+22:19:36.378 [main] INFO  com.api.filters.LoggingFilter - Response Status: 200
+22:19:36.440 [main] INFO  com.api.filters.LoggingFilter - Response Body: {
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJSYWh1bDEwMjUiLCJpYXQiOjE3NjA0NzY3NzYsImV4cCI6MTc2MDQ4MDM3Nn0.cIsaDZLZsoX5g-EzS4eV8AUgdUQPuP9doacTbSxftPI",
+    "type": "Bearer",
+    "id": 3024,
+    "username": "Rahul1025",
+    "email": "rrahul.gupta1089@gmail.com",
+    "roles": [
+        "ROLE_USER"
+    ]
+}
+22:19:36.513 [main] INFO  com.api.listeners.TestListener - Test Passed: loginTest
+22:20:31.378 [main] INFO  com.api.listeners.TestListener - Test Started: loginTest
+22:20:33.208 [main] INFO  com.api.filters.LoggingFilter - Request: POST http://64.227.160.186:8080/api/auth/login
+22:20:33.209 [main] INFO  com.api.filters.LoggingFilter - Headers: Accept=*/*
+Content-Type=application/json
+22:20:33.220 [main] ERROR com.api.listeners.TestListener - Test Failed: loginTest
+22:20:33.221 [main] ERROR com.api.listeners.TestListener - Exception: 
+java.lang.ClassCastException: class java.lang.String cannot be cast to class [C (java.lang.String and [C are in module java.base of loader 'bootstrap')
+	at com.api.filters.LoggingFilter.logRequest(LoggingFilter.java:29) ~[test-classes/:?]
+	at com.api.filters.LoggingFilter.filter(LoggingFilter.java:19) ~[test-classes/:?]
+	at io.restassured.filter.Filter$filter.call(Unknown Source) ~[?:?]
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45) ~[groovy-4.0.6.jar:4.0.6]
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125) ~[groovy-4.0.6.jar:4.0.6]
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:157) ~[groovy-4.0.6.jar:4.0.6]
+	at io.restassured.internal.filter.FilterContextImpl.next(FilterContextImpl.groovy:72) ~[rest-assured-5.3.0.jar:?]
+	at io.restassured.filter.FilterContext$next.call(Unknown Source) ~[?:?]
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45) ~[groovy-4.0.6.jar:4.0.6]
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125) ~[groovy-4.0.6.jar:4.0.6]
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:148) ~[groovy-4.0.6.jar:4.0.6]
+	at io.restassured.internal.RequestSpecificationImpl.applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy:1704) ~[rest-assured-5.3.0.jar:?]
+	at io.restassured.internal.RequestSpecificationImpl.this$2$applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy) ~[rest-assured-5.3.0.jar:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343) ~[groovy-4.0.6.jar:4.0.6]
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328) ~[groovy-4.0.6.jar:4.0.6]
+	at groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1348) ~[groovy-4.0.6.jar:4.0.6]
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1103) ~[groovy-4.0.6.jar:4.0.6]
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1009) ~[groovy-4.0.6.jar:4.0.6]
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:792) ~[groovy-4.0.6.jar:4.0.6]
+	at io.restassured.internal.RequestSpecificationImpl.invokeMethod(RequestSpecificationImpl.groovy) ~[rest-assured-5.3.0.jar:?]
+	at org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.call(PogoInterceptableSite.java:46) ~[groovy-4.0.6.jar:4.0.6]
+	at org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.callCurrent(PogoInterceptableSite.java:57) ~[groovy-4.0.6.jar:4.0.6]
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49) ~[groovy-4.0.6.jar:4.0.6]
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171) ~[groovy-4.0.6.jar:4.0.6]
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:203) ~[groovy-4.0.6.jar:4.0.6]
+	at io.restassured.internal.RequestSpecificationImpl.applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy:1710) ~[rest-assured-5.3.0.jar:?]
+	at io.restassured.internal.RequestSpecificationImpl.this$2$applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy) ~[rest-assured-5.3.0.jar:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343) ~[groovy-4.0.6.jar:4.0.6]
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328) ~[groovy-4.0.6.jar:4.0.6]
+	at groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1348) ~[groovy-4.0.6.jar:4.0.6]
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1103) ~[groovy-4.0.6.jar:4.0.6]
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1009) ~[groovy-4.0.6.jar:4.0.6]
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:792) ~[groovy-4.0.6.jar:4.0.6]
+	at io.restassured.internal.RequestSpecificationImpl.invokeMethod(RequestSpecificationImpl.groovy) ~[rest-assured-5.3.0.jar:?]
+	at org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.call(PogoInterceptableSite.java:46) ~[groovy-4.0.6.jar:4.0.6]
+	at org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.callCurrent(PogoInterceptableSite.java:57) ~[groovy-4.0.6.jar:4.0.6]
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49) ~[groovy-4.0.6.jar:4.0.6]
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171) ~[groovy-4.0.6.jar:4.0.6]
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:203) ~[groovy-4.0.6.jar:4.0.6]
+	at io.restassured.internal.RequestSpecificationImpl.post(RequestSpecificationImpl.groovy:176) ~[rest-assured-5.3.0.jar:?]
+	at io.restassured.internal.RequestSpecificationImpl.post(RequestSpecificationImpl.groovy) ~[rest-assured-5.3.0.jar:?]
+	at com.api.base.BaseService.postRequest(BaseService.java:38) ~[test-classes/:?]
+	at com.api.base.AuthService.Login(AuthService.java:16) ~[test-classes/:?]
+	at com.api.tests.LoginAPITest3.loginTest(LoginAPITest3.java:23) ~[test-classes/:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134) ~[testng-7.10.2.jar:7.10.2]
+	at java.util.ArrayList.forEach(ArrayList.java:1596) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:739) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestRunner.run(TestRunner.java:614) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuites(TestNG.java:1112) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.run(TestNG.java:1079) [testng-7.10.2.jar:7.10.2]
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
+23:04:58.787 [main] INFO  com.api.listeners.TestListener - Test Started: loginTest
+23:05:00.641 [main] INFO  com.api.filters.LoggingFilter - Request: POST http://64.227.160.186:8080/api/auth/login
+23:05:00.642 [main] INFO  com.api.filters.LoggingFilter - Headers: Accept=*/*
+Content-Type=application/json
+23:05:01.808 [main] INFO  com.api.filters.LoggingFilter - Response Status: 200
+23:05:01.872 [main] INFO  com.api.filters.LoggingFilter - Response Body: {
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJSYWh1bDEwMjUiLCJpYXQiOjE3NjA0Nzk1MDEsImV4cCI6MTc2MDQ4MzEwMX0.mz-HNUyXK-DnyRYl_e53zOqh32DIjHste2YvAD8IkQ4",
+    "type": "Bearer",
+    "id": 3024,
+    "username": "Rahul1025",
+    "email": "rrahul.gupta1089@gmail.com",
+    "roles": [
+        "ROLE_USER"
+    ]
+}
+23:05:01.930 [main] INFO  com.api.listeners.TestListener - Test Passed: loginTest
+23:06:42.508 [main] INFO  com.api.listeners.TestListener - Test Started: loginTest
+23:06:44.553 [main] INFO  com.api.filters.LoggingFilter - Request: POST http://64.227.160.186:8080/api/auth/login
+23:06:44.554 [main] INFO  com.api.filters.LoggingFilter - Headers: Accept=*/*
+Content-Type=application/json
+23:06:45.646 [main] INFO  com.api.filters.LoggingFilter - Response Status: 200
+23:06:45.707 [main] INFO  com.api.filters.LoggingFilter - Response Body: {
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJSYWh1bDEwMjUiLCJpYXQiOjE3NjA0Nzk2MDUsImV4cCI6MTc2MDQ4MzIwNX0.w2BqQBv3cT1h7dtdhGTJES134yjcYFQbzrp_bJF9mm4",
+    "type": "Bearer",
+    "id": 3024,
+    "username": "Rahul1025",
+    "email": "rrahul.gupta1089@gmail.com",
+    "roles": [
+        "ROLE_USER"
+    ]
+}
+23:06:45.767 [main] INFO  com.api.listeners.TestListener - Test Passed: loginTest
+23:14:57.647 [main] INFO  com.api.listeners.TestListener - Test Started: loginTest
+23:14:59.637 [main] INFO  com.api.filters.LoggingFilter - Request: POST http://64.227.160.186:8080/api/auth/login
+23:14:59.638 [main] INFO  com.api.filters.LoggingFilter - Headers: Accept=*/*
+Content-Type=application/json
+23:15:00.755 [main] INFO  com.api.filters.LoggingFilter - Response Status: 200
+23:15:00.816 [main] INFO  com.api.filters.LoggingFilter - Response Body: {
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJSYWh1bDEwMjUiLCJpYXQiOjE3NjA0ODAxMDAsImV4cCI6MTc2MDQ4MzcwMH0.ZHKAh66TF8iZYxMOl1hz_Ns7a7ETVMrSfld7hHLEfM4",
+    "type": "Bearer",
+    "id": 3024,
+    "username": "Rahul1025",
+    "email": "rrahul.gupta1089@gmail.com",
+    "roles": [
+        "ROLE_USER"
+    ]
+}
+23:15:00.876 [main] INFO  com.api.listeners.TestListener - Test Passed: loginTest
